@@ -1,10 +1,10 @@
 import { sequence } from '@sveltejs/kit/hooks';
 import * as Sentry from '@sentry/sveltekit';
-import { PUBLIC_USE_MOCK_API } from '$env/static/public';
+import { PUBLIC_USE_MOCK_API, PUBLIC_SENTRY_DSN } from '$env/static/public';
 
 Sentry.init({
-	dsn: 'https://431781bc3e3b4976b9613de3985fb110@o4505457000120320.ingest.sentry.io/4505457003266048',
-	enabled: process.env.NODE_ENV !== 'development'
+	dsn: PUBLIC_SENTRY_DSN,
+	enabled: Boolean(PUBLIC_SENTRY_DSN) && process.env.NODE_ENV !== 'development'
 });
 
 const useMock = PUBLIC_USE_MOCK_API === 'TRUE' ? true : false;
