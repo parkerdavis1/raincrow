@@ -34,5 +34,9 @@
 		"dayjs": "^1.11.23",
 		"lunarphase-js": "^2.0.3",
 		"svelte-i18n": "^4.0.1"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
 	}
 }

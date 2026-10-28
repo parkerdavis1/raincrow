@@ -1,8 +1,14 @@
 <script>
 	export let isPreview;
 	export let isPost;
-	import { postParsedWeather, preParsedWeather, options, postStatus, preStatus } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
+	import {
+		postParsedWeather,
+		preParsedWeather,
+		options,
+		postStatus,
+		preStatus
+	} from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
 </script>
 
 <div class="weatherDisp-container">

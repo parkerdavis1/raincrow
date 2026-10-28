@@ -1,9 +1,9 @@
 <script>
-	import LocaleSwitcher from '$lib/components/LocaleSwitcher.svelte';
-	import DailyRequestPane from '$lib/components/DailyRequestPane.svelte';
+	import LocaleSwitcher from '#lib/components/LocaleSwitcher.svelte';
+	import DailyRequestPane from '#lib/components/DailyRequestPane.svelte';
 
-	import { optionsView, aboutView, dailyCountError } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
+	import { optionsView, aboutView, dailyCountError } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
 	import DailyRequestFooter from './DailyRequestFooter.svelte';
 
 	const toggleOptions = () => {

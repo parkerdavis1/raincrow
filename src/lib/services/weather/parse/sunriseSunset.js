@@ -1,4 +1,4 @@
-import dayjs from '$lib/services/dayjsExtended';
+import dayjs from '#lib/services/dayjsExtended.js';
 
 export function parseSunrise(weatherResults) {
 	const parsedSunrise = dayjs

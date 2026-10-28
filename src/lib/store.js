@@ -1,8 +1,8 @@
 import { writable, derived } from 'svelte/store';
-import { setWithExpiry, getWithExpiry } from '$lib/services/limiter';
-import { renderCopyText } from '$lib/services/renderCopyText';
-import { defaultOptions } from '$lib/services/defaults';
-import { browser } from '$app/environment';
+import { setWithExpiry, getWithExpiry } from '#lib/services/limiter.js';
+import { renderCopyText } from '#lib/services/renderCopyText.js';
+import { defaultOptions } from '#lib/services/defaults.js';
+import { browser } from '$app/env';
 
 // export const options = writable();
 export const options = writable(
@@ -127,6 +127,7 @@ export let preFormInput = writable(
 		duration: 0
 	}
 );
+
 preFormInput.subscribe((value) => (sessionStorage.preFormInput = JSON.stringify(value)));
 
 export let preFormValidationErrors = writable({

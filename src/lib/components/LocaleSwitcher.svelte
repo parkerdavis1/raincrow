@@ -1,5 +1,5 @@
 <script>
-	import { language, languageChange, postStatus, preStatus } from '$lib/store';
+	import { language, languageChange, postStatus, preStatus } from '#lib/store.js';
 
 	function switchLocale() {
 		// prevent showing stale data in the wrong language when switching languages

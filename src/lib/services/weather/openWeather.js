@@ -1,4 +1,4 @@
-import { OPENWEATHER_KEY } from '$env/static/private';
+import { OPENWEATHER_KEY } from '$app/env/private';
 
 async function queryOpenWeather(unixTime, lat, lon, lang, fetch) {
 	// async function queryOpenWeather(unixTime, lat, lon, lang = 'en') {

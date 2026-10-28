@@ -1,6 +1,6 @@
 <script>
-	import '$lib/styles/app.css';
-	import '$lib/styles/reset.css';
+	import '#lib/styles/app.css';
+	import '#lib/styles/reset.css';
 </script>
 
 <svelte:head>

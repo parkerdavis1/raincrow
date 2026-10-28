@@ -1,5 +1,5 @@
-import { dataRange, capitalizeFirst } from '$lib/services/helpers';
-import conversions from '$lib/services/conversions';
+import { dataRange, capitalizeFirst } from '#lib/services/helpers.js';
+import conversions from '#lib/services/conversions.js';
 
 export function parseWindspeed(weatherResults) {
 	let windspeed = {

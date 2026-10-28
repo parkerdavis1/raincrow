@@ -1,5 +1,5 @@
 import { get } from 'svelte/store';
-import { _ } from '$lib/services/i18n';
+import { _ } from '#lib/services/i18n.js';
 import { parseIcon } from './parse/icon';
 import { parseConditions } from './parse/conditions';
 import { parseTemperature } from './parse/temperature';

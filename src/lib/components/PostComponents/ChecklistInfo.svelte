@@ -1,5 +1,5 @@
 <script>
-	import { postChecklistInfo, postStatus } from '$lib/store';
+	import { postChecklistInfo, postStatus } from '#lib/store.js';
 </script>
 
 <div class="checklist-info full-width">

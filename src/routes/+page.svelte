@@ -1,21 +1,21 @@
 <script>
 	// export let data;
 
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 
 	// Components
-	import PostView from '$lib/components/PostView.svelte';
-	import PreView from '$lib/components/PreView.svelte';
-	import AboutView from '$lib/components/AboutView.svelte';
-	import Footer from '$lib/components/Footer.svelte';
-	import Header from '$lib/components/Header.svelte';
-	import OptionsView from '$lib/components/OptionsView.svelte';
+	import PostView from '#lib/components/PostView.svelte';
+	import PreView from '#lib/components/PreView.svelte';
+	import AboutView from '#lib/components/AboutView.svelte';
+	import Footer from '#lib/components/Footer.svelte';
+	import Header from '#lib/components/Header.svelte';
+	import OptionsView from '#lib/components/OptionsView.svelte';
 
 	// Helpers
-	import { _, setupI18n } from '$lib/services/i18n';
+	import { _, setupI18n } from '#lib/services/i18n.js';
 
 	// Stores
-	import { aboutView, optionsView, language, viewingPost } from '$lib/store';
+	import { aboutView, optionsView, language, viewingPost } from '#lib/store.js';
 
 	// ---- LANGUAGE ----
 
@@ -52,7 +52,6 @@
 </script>
 
 <!-- --------START OF APP-------- -->
-
 <svelte:window on:keydown={menuEsc} />
 
 <div class="vertical-grid-container" class:blur={$optionsView || $aboutView}>

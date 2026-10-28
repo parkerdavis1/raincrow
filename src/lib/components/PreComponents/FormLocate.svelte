@@ -1,7 +1,7 @@
 <script>
-	import { _ } from '$lib/services/i18n';
-	import { preFormInput, preFormValidationErrors, preStatus } from '$lib/store';
-	import { validateLatlon } from '$lib/services/validation';
+	import { _ } from '#lib/services/i18n.js';
+	import { preFormInput, preFormValidationErrors, preStatus } from '#lib/store.js';
+	import { validateLatlon } from '#lib/services/validation.js';
 
 	// Validation
 	$: if (validateLatlon($preFormInput.latlon)) {

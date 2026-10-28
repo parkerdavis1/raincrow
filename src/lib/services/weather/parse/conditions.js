@@ -1,4 +1,4 @@
-import { capitalizeFirst } from '$lib/services/helpers';
+import { capitalizeFirst } from '#lib/services/helpers.js';
 
 export function parseConditions(weatherResults) {
 	let parsedConditions = '';

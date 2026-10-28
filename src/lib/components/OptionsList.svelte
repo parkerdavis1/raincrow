@@ -1,7 +1,7 @@
 <script>
-	import { options } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
-	import LocaleSwitcher from '$lib/components/LocaleSwitcher.svelte';
+	import { options } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
+	import LocaleSwitcher from '#lib/components/LocaleSwitcher.svelte';
 </script>
 
 <div class="options-list">

@@ -1,4 +1,4 @@
-import { _ } from '$lib/services/i18n';
+import { _ } from '#lib/services/i18n.js';
 import { get } from 'svelte/store';
 
 // render clipboard copy text

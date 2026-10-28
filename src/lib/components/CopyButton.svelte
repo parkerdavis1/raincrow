@@ -4,7 +4,7 @@
 	let copyButtonText = $_('clipboard.copy');
 	let copyButtonDisabled = false;
 
-	import { _ } from '$lib/services/i18n';
+	import { _ } from '#lib/services/i18n.js';
 	import { preWeatherCopy, postWeatherCopy, preStatus, postStatus } from '../store';
 
 	$: if ($postStatus === 'loading' || $preStatus === 'loading') {

@@ -1,6 +1,6 @@
 <script>
-	import { dailyCount } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
+	import { dailyCount } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
 
 	$: remainingCount = 5 - $dailyCount;
 </script>

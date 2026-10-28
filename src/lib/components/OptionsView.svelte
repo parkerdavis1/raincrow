@@ -1,10 +1,10 @@
 <script>
-	import WeatherResults from '$lib/components/WeatherResults.svelte';
-	import OptionsList from '$lib/components/OptionsList.svelte';
-	import ResultsPane from '$lib/components/ResultsPane.svelte';
+	import WeatherResults from '#lib/components/WeatherResults.svelte';
+	import OptionsList from '#lib/components/OptionsList.svelte';
+	import ResultsPane from '#lib/components/ResultsPane.svelte';
 
-	import { postStatus, preStatus, optionsView, viewingPost, dailyCountError } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
+	import { postStatus, preStatus, optionsView, viewingPost, dailyCountError } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
 </script>
 
 <div class="menu-container options-container">

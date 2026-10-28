@@ -1,7 +1,7 @@
 <script>
-	import { _ } from '$lib/services/i18n';
-	import { preFormInput, preFormValidationErrors } from '$lib/store';
-	import { validateDuration } from '$lib/services/validation';
+	import { _ } from '#lib/services/i18n.js';
+	import { preFormInput, preFormValidationErrors } from '#lib/store.js';
+	import { validateDuration } from '#lib/services/validation.js';
 
 	$: if (validateDuration($preFormInput.duration)) {
 		$preFormValidationErrors.duration = false;

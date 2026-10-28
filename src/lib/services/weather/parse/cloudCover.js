@@ -1,4 +1,4 @@
-import { dataRange } from '$lib/services/helpers';
+import { dataRange } from '#lib/services/helpers.js';
 
 export function parseCloudCover(weatherResults) {
 	let cloudCover = {

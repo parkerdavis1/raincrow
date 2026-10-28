@@ -1,9 +1,9 @@
 <script>
 	export let currentDateTime;
 
-	import { _ } from '$lib/services/i18n';
-	import { preFormInput, preFormValidationErrors } from '$lib/store';
-	import { validateStartTime } from '$lib/services/validation';
+	import { _ } from '#lib/services/i18n.js';
+	import { preFormInput, preFormValidationErrors } from '#lib/store.js';
+	import { validateStartTime } from '#lib/services/validation.js';
 
 	if (!$preFormInput.startTime) {
 		$preFormInput.startTime = currentDateTime.startOf('hour').format('HH:mm');

@@ -1,16 +1,16 @@
-import { getWeatherForStartAndEnd } from '$lib/services/weather/openWeather';
-import { parseLatlon } from '$lib/services/parseLatlon';
-import dayjs from '$lib/services/dayjsExtended';
+import { getWeatherForStartAndEnd } from '#lib/services/weather/openWeather.js';
+import { parseLatlon } from '#lib/services/parseLatlon.js';
+import dayjs from '#lib/services/dayjsExtended.js';
 import { fail } from '@sveltejs/kit';
 import {
 	validateLatlon,
 	validateDate,
 	validateStartTime,
 	validateDuration
-} from '$lib/services/validation';
+} from '#lib/services/validation.js';
 // import { find } from 'geo-tz';
-import { getTimezone } from '$lib/services/timezone/getTimezone';
-import { getLunarPhase } from '$lib/services/getLunarPhase.js';
+import { getTimezone } from '#lib/services/timezone/getTimezone.js';
+import { getLunarPhase } from '#lib/services/getLunarPhase.js';
 
 export default async function preGetWeather({ fetch, request, cookies }) {
 	const lang = cookies.get('lang');

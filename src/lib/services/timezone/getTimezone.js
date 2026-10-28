@@ -1,4 +1,4 @@
-import { TIMEZONE_API_URL } from '$env/static/private';
+import { TIMEZONE_API_URL } from '$app/env/private';
 
 export async function getTimezone(lat, lon, fetch) {
 	const url = new URL(TIMEZONE_API_URL);

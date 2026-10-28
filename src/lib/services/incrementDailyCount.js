@@ -1,7 +1,7 @@
-import { PUBLIC_INCREMENT_DAILY_COUNT } from '$env/static/public';
+import { PUBLIC_INCREMENT_DAILY_COUNT } from '$app/env/public';
 
-import { dev } from '$app/environment';
-import { dailyCount } from '$lib/store';
+import { dev } from '$app/env';
+import { dailyCount } from '#lib/store.js';
 import { get } from 'svelte/store';
 
 export function incrementDailyCount() {

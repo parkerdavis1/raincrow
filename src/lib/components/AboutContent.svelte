@@ -1,6 +1,6 @@
 <script>
 	import { _ } from '../services/i18n';
-	import openweatherLogo from '$lib/assets/openweatherlogo-light.jpg';
+	import openweatherLogo from '#lib/assets/openweatherlogo-light.jpg';
 </script>
 
 <h2>{$_('about.welcome')}! &#x1F326;</h2>

@@ -1,9 +1,9 @@
-import { getChecklistInfo } from '$lib/services/weather/getChecklistInfo';
-import { getWeatherForStartAndEnd } from '$lib/services/weather/openWeather';
-import { validateChecklistId } from '$lib/services/validation';
+import { getChecklistInfo } from '#lib/services/weather/getChecklistInfo.js';
+import { getWeatherForStartAndEnd } from '#lib/services/weather/openWeather.js';
+import { validateChecklistId } from '#lib/services/validation.js';
 import { fail } from '@sveltejs/kit';
-import { getTimezone } from '$lib/services/timezone/getTimezone';
-import { getLunarPhase } from '$lib/services/getLunarPhase.js';
+import { getTimezone } from '#lib/services/timezone/getTimezone.js';
+import { getLunarPhase } from '#lib/services/getLunarPhase.js';
 
 export default async function postGetWeather({ fetch, request, cookies }) {
 	const lang = cookies.get('lang');

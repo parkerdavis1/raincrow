@@ -1,9 +1,9 @@
 <script>
 	export let currentDateTime;
 
-	import { preFormInput, preFormValidationErrors } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
-	import { validateDate } from '$lib/services/validation';
+	import { preFormInput, preFormValidationErrors } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
+	import { validateDate } from '#lib/services/validation.js';
 
 	if (!$preFormInput.date) {
 		$preFormInput.date = currentDateTime.format('YYYY-MM-DD');

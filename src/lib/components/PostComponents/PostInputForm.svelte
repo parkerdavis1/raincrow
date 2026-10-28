@@ -1,6 +1,6 @@
 <script>
 	import { enhance, applyAction } from '$app/forms';
-	import { _ } from '$lib/services/i18n';
+	import { _ } from '#lib/services/i18n.js';
 	import {
 		postStatus,
 		postChecklistId,
@@ -9,11 +9,11 @@
 		dailyCountError,
 		languageChange,
 		postParsedWeather
-	} from '$lib/store';
-	import { validateChecklistId } from '$lib/services/validation';
-	import { incrementDailyCount } from '$lib/services/incrementDailyCount';
+	} from '#lib/store.js';
+	import { validateChecklistId } from '#lib/services/validation.js';
+	import { incrementDailyCount } from '#lib/services/incrementDailyCount.js';
 
-	import { parseWeather } from '$lib/services/weather/parseWeather';
+	import { parseWeather } from '#lib/services/weather/parseWeather.js';
 	$: isChecklistId = validateChecklistId($postChecklistId);
 
 	// When language changes, resubmit form to get weather in correct language

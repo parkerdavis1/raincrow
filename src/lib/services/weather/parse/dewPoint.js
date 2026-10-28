@@ -1,5 +1,5 @@
-import { dataRange } from '$lib/services/helpers';
-import { convertToCelsius } from '$lib/services/conversions';
+import { dataRange } from '#lib/services/helpers.js';
+import { convertToCelsius } from '#lib/services/conversions.js';
 
 export function parseDewPoint(weatherResults) {
 	let startDewPoint = weatherResults.start.data[0].dew_point;

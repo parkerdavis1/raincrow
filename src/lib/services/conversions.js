@@ -1,5 +1,5 @@
 import { get } from 'svelte/store';
-import { _ } from '$lib/services/i18n';
+import { _ } from '#lib/services/i18n.js';
 
 export function convertToCelsius(tempF) {
 	// if (typeof tempF !== 'number') throw Error('Input must be a number');

@@ -1,7 +1,7 @@
 <script>
-	import { viewingPost, postStatus, preStatus } from '$lib/store';
+	import { viewingPost, postStatus, preStatus } from '#lib/store.js';
 
-	import { _ } from '$lib/services/i18n';
+	import { _ } from '#lib/services/i18n.js';
 
 	const handlePostClick = () => {
 		$viewingPost = true;

@@ -1,6 +1,6 @@
-import { _ } from '$lib/services/i18n';
+import { _ } from '#lib/services/i18n.js';
 import { get } from 'svelte/store';
-import { dataRange } from '$lib/services/helpers';
+import { dataRange } from '#lib/services/helpers.js';
 
 function convertDegreesToDirection(deg) {
 	if ((deg >= 0 && deg < 22.5) || (deg >= 337.5 && deg <= 360)) {

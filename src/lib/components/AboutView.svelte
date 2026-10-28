@@ -1,7 +1,7 @@
 <script>
-	import { aboutView } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
-	import AboutContent from '$lib/components/AboutContent.svelte';
+	import { aboutView } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
+	import AboutContent from '#lib/components/AboutContent.svelte';
 </script>
 
 <div class="menu-container">

@@ -1,7 +1,7 @@
 <script>
-	import { dailyCount, dailyCountError } from '$lib/store';
-	import { language } from '$lib/store';
-	import { _ } from '$lib/services/i18n';
+	import { dailyCount, dailyCountError } from '#lib/store.js';
+	import { language } from '#lib/store.js';
+	import { _ } from '#lib/services/i18n.js';
 	import dayjs from 'dayjs';
 	import relativeTime from 'dayjs/plugin/relativeTime';
 	dayjs.extend(relativeTime);

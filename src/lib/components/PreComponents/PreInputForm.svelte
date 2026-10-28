@@ -1,15 +1,15 @@
 <script>
 	import { enhance, applyAction } from '$app/forms';
-	import { _ } from '$lib/services/i18n';
-	import dayjs from '$lib/services/dayjsExtended';
-	import { parseWeather } from '$lib/services/weather/parseWeather';
-	import { incrementDailyCount } from '$lib/services/incrementDailyCount';
+	import { _ } from '#lib/services/i18n.js';
+	import dayjs from '#lib/services/dayjsExtended.js';
+	import { parseWeather } from '#lib/services/weather/parseWeather.js';
+	import { incrementDailyCount } from '#lib/services/incrementDailyCount.js';
 
 	// Components
-	import FormLocate from '$lib/components/PreComponents/FormLocate.svelte';
-	import FormDate from '$lib/components/PreComponents/FormDate.svelte';
-	import FormStartTime from '$lib/components/PreComponents/FormStartTime.svelte';
-	import FormDuration from '$lib/components/PreComponents/FormDuration.svelte';
+	import FormLocate from '#lib/components/PreComponents/FormLocate.svelte';
+	import FormDate from '#lib/components/PreComponents/FormDate.svelte';
+	import FormStartTime from '#lib/components/PreComponents/FormStartTime.svelte';
+	import FormDuration from '#lib/components/PreComponents/FormDuration.svelte';
 
 	// Stores
 	import {
@@ -20,7 +20,7 @@
 		preErrorText,
 		preFormInput,
 		preFormValidationErrors
-	} from '$lib/store';
+	} from '#lib/store.js';
 
 	// Date Time
 	const currentDateTime = dayjs();

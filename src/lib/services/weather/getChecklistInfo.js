@@ -1,6 +1,6 @@
-import dayjs from '$lib/services/dayjsExtended';
-import { EBIRD_KEY } from '$env/static/private';
-import { extractChecklistId } from '$lib/services/validation';
+import dayjs from '#lib/services/dayjsExtended.js';
+import { EBIRD_KEY } from '$app/env/private';
+import { extractChecklistId } from '#lib/services/validation.js';
 
 export async function getChecklistInfo(checklistId, fetch) {
 	// Structure of returned objects

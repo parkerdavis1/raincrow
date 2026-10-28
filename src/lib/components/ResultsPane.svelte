@@ -1,12 +1,18 @@
 <script>
 	export let isPost;
 
-	import WeatherResults from '$lib/components/WeatherResults.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
-	import DailyRequestPane from '$lib/components/DailyRequestPane.svelte';
+	import WeatherResults from '#lib/components/WeatherResults.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
+	import DailyRequestPane from '#lib/components/DailyRequestPane.svelte';
 
-	import { _ } from '$lib/services/i18n';
-	import { dailyCountError, postStatus, postErrorText, preStatus, preErrorText } from '$lib/store';
+	import { _ } from '#lib/services/i18n.js';
+	import {
+		dailyCountError,
+		postStatus,
+		postErrorText,
+		preStatus,
+		preErrorText
+	} from '#lib/store.js';
 </script>
 
 <div class="full-width">
