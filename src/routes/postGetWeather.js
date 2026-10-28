@@ -8,7 +8,17 @@ import { getLunarPhase } from '$lib/services/getLunarPhase.js';
 export default async function postGetWeather({ fetch, request, cookies }) {
 	const lang = cookies.get('lang');
 	console.log('LANG FROM COOKIE', lang);
-	const data = await request.formData();
+
+	let data;
+	try {
+		data = await request.formData();
+	} catch {
+		return fail(400, {
+			type: 'checklistValidate',
+			checklistId: ''
+		});
+	}
+
 	const checklistId = data.get('checklistId');
 
 	// dayjsTimes needs to be kept separate from the response

@@ -1,0 +1,4 @@
+allowBuilds:
+  '@sentry/cli': set this to true or false
+  es5-ext: false
+  esbuild: true

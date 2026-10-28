@@ -14,7 +14,22 @@ import { getLunarPhase } from '$lib/services/getLunarPhase.js';
 
 export default async function preGetWeather({ fetch, request, cookies }) {
 	const lang = cookies.get('lang');
-	const data = await request.formData();
+
+	let data;
+	try {
+		data = await request.formData();
+	} catch {
+		return fail(400, {
+			type: 'malformedForm',
+			message: 'Could not parse form data',
+			errors: ['form'],
+			latlon: '',
+			date: '',
+			startTime: '',
+			duration: null
+		});
+	}
+
 	const latlon = data.get('latlon');
 	const date = data.get('date');
 	const startTime = data.get('startTime');
@@ -53,16 +68,16 @@ export default async function preGetWeather({ fetch, request, cookies }) {
 		startTime,
 		duration
 	};
-	if (
-		!validateLatlon(latlon) ||
-		!validateDate(date) ||
-		!validateStartTime(startTime) ||
-		!validateDuration(duration)
-	) {
-		if (!validateLatlon(latlon)) errorObj.errors.push('latlon');
-		if (!validateDate(date)) errorObj.errors.push('date');
-		if (!validateStartTime(startTime)) errorObj.errors.push('startTime');
-		if (!validateDuration(duration)) errorObj.errors.push('duration');
+	const latlonValid = validateLatlon(latlon);
+	const dateValid = validateDate(date);
+	const startTimeValid = validateStartTime(startTime);
+	const durationValid = validateDuration(duration);
+
+	if (!latlonValid || !dateValid || !startTimeValid || !durationValid) {
+		if (!latlonValid) errorObj.errors.push('latlon');
+		if (!dateValid) errorObj.errors.push('date');
+		if (!startTimeValid) errorObj.errors.push('startTime');
+		if (!durationValid) errorObj.errors.push('duration');
 		return fail(400, errorObj);
 	}
 
