@@ -1,10 +1,12 @@
-import { build, files, version } from '$service-worker';
+import { version } from '$app/env';
+import { immutable, assets } from '$app/manifest';
+import { resolve } from '$app/paths';
 
 const CACHE = `cache-${version}`;
 
 const ASSETS = [
-	...build, // the app itself
-	...files // everything in 'static'
+	...immutable.map((asset) => resolve(asset.path)), // the app itself
+	...assets.map((asset) => resolve(asset.path)) // everything in 'static'
 ];
 
 self.addEventListener('install', (event) => {
