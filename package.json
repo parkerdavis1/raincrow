@@ -14,24 +14,24 @@
 		"format": "prettier --plugin-search-dir . --write ."
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.58.2",
-		"@sveltejs/adapter-auto": "^7.0.1",
-		"@sveltejs/adapter-netlify": "^6.0.4",
-		"@sveltejs/kit": "^2.55.0",
-		"@sveltejs/vite-plugin-svelte": "^7.0.0",
-		"eslint": "^10.1.0",
+		"@playwright/test": "^1.64.1",
+		"@sveltejs/adapter-auto": "^8.0.0",
+		"@sveltejs/adapter-netlify": "^7.0.1",
+		"@sveltejs/kit": "^3.1.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"eslint": "^10.13.0",
 		"eslint-config-prettier": "^10.1.8",
-		"eslint-plugin-svelte": "^3.16.0",
-		"prettier": "^3.8.1",
-		"prettier-plugin-svelte": "^3.5.1",
-		"svelte": "^5.54.1",
-		"vite": "^8.0.1",
-		"vitest": "^4.1.0"
+		"eslint-plugin-svelte": "^3.23.1",
+		"prettier": "^3.9.10",
+		"prettier-plugin-svelte": "^4.1.1",
+		"svelte": "^5.57.3",
+		"vite": "^8.3.5",
+		"vitest": "^5.0.5"
 	},
 	"type": "module",
 	"dependencies": {
-		"@sentry/sveltekit": "^10.45.0",
-		"dayjs": "^1.11.20",
+		"@sentry/sveltekit": "^11.9.0",
+		"dayjs": "^1.11.23",
 		"lunarphase-js": "^2.0.3",
 		"svelte-i18n": "^4.0.1"
 	}
