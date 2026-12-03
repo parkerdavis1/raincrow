@@ -92,7 +92,10 @@ export async function getChecklistInfo(checklistId, fetch) {
 	} catch (error) {
 		console.log('-----ERROR (getChecklistInfo)-----');
 		// return error;
-		return { error: error?.error || error?.message || 'submitted.general_checklist_error' };
+		const message = error?.error || error?.message || 'submitted.general_checklist_error';
+		// This value is passed straight into action data, which SvelteKit
+		// serializes with devalue; it must always be a string.
+		return { error: typeof message === 'string' ? message : 'submitted.general_checklist_error' };
 	}
 }
 

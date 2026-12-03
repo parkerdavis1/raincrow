@@ -12,6 +12,10 @@ import {
 import { getTimezone } from '#lib/services/timezone/getTimezone.js';
 import { getLunarPhase } from '#lib/services/getLunarPhase.js';
 
+// FormData values can be File objects, which SvelteKit cannot serialize in an
+// action response. Only ever pass strings through to the response payload.
+const formString = (value) => (typeof value === 'string' ? value : '');
+
 export default async function preGetWeather({ fetch, request, cookies }) {
 	const lang = cookies.get('lang');
 
@@ -30,10 +34,10 @@ export default async function preGetWeather({ fetch, request, cookies }) {
 		});
 	}
 
-	const latlon = data.get('latlon');
-	const date = data.get('date');
-	const startTime = data.get('startTime');
-	const duration = parseInt(data.get('duration'));
+	const latlon = formString(data.get('latlon'));
+	const date = formString(data.get('date'));
+	const startTime = formString(data.get('startTime'));
+	const duration = parseInt(formString(data.get('duration')));
 
 	let dayjsTimes = {
 		offset: 0,
@@ -108,7 +112,7 @@ export default async function preGetWeather({ fetch, request, cookies }) {
 		return fail(400, {
 			...errorObj,
 			type: 'GetWeatherForStartAndEnd error',
-			message: preWeather.weatherResults.error
+			message: String(preWeather.weatherResults.error)
 		});
 	}
 

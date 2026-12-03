@@ -19,7 +19,10 @@ export default async function postGetWeather({ fetch, request, cookies }) {
 		});
 	}
 
-	const checklistId = data.get('checklistId');
+	// Coerce non-string form values (e.g. File uploads) so they can never end up
+	// in the action response, which SvelteKit serializes with devalue.
+	const rawChecklistId = data.get('checklistId');
+	const checklistId = typeof rawChecklistId === 'string' ? rawChecklistId : '';
 
 	// dayjsTimes needs to be kept separate from the response
 	// object because you cannot send dayjs objects via JSON
@@ -73,7 +76,7 @@ export default async function postGetWeather({ fetch, request, cookies }) {
 	if (checklistResponse.error) {
 		return fail(400, {
 			type: 'checklistResponse',
-			message: checklistResponse.error,
+			message: String(checklistResponse.error),
 			checklistId
 		});
 	}
@@ -106,7 +109,7 @@ export default async function postGetWeather({ fetch, request, cookies }) {
 	if (postWeather.weatherResults.error) {
 		return fail(400, {
 			type: 'openweatherResponse',
-			message: postWeather.weatherResults.error,
+			message: String(postWeather.weatherResults.error),
 			checklistId
 		});
 	}

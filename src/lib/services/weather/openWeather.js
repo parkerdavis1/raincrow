@@ -11,7 +11,7 @@ async function queryOpenWeather(unixTime, lat, lon, lang, fetch) {
 		console.log('Weather Response for ' + unixTime);
 		console.log(jsonResponse);
 		return jsonResponse;
-	} else throw `${response.statusText} (code: ${response.status})`;
+	} else throw new Error(`${response.statusText} (code: ${response.status})`);
 }
 
 export async function getWeatherForStartAndEnd(infoObj, dayjsTimes, fetch) {
@@ -41,7 +41,9 @@ export async function getWeatherForStartAndEnd(infoObj, dayjsTimes, fetch) {
 			);
 		}
 	} catch (error) {
-		return { error };
+		// Only return a string: SvelteKit serializes action data with devalue,
+		// which cannot serialize Error instances (they end up as non-POJOs).
+		return { error: error instanceof Error ? error.message : String(error) };
 	}
 	return weatherResults;
 }
